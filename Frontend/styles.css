@@ -9,6 +9,8 @@
     margin-top: 100px;
     margin-left: auto;
     margin-right: auto;
+    background-color: aqua;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
 }
 
 .card img{
@@ -25,4 +27,28 @@
 .card button:hover{
     background-color: wheat;
     color: darkblue;
+    cursor: pointer;
+}
+
+.navbar{
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(170, 251, 236);
+}
+
+.navbar a{
+    padding: 15px;
+    text-decoration:none;
+    color: grey;
+}
+
+.navbar a:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+body{
+    background-color: antiquewhite;
+    margin: 0px;
 }
